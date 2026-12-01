@@ -26,8 +26,8 @@ export const TOOLS: HotWireTool[] = [
     shortName: 'Bench',
     name: 'HotWire Bench',
     summary:
-      'One mixed-signal instrument: up to 8 configurable AD/DI/DO channels, shared device timebase, UART/SPI/I²C decoders, and per-pin digital outputs in a single oscilloscope-style view.',
-    note: 'V0.2 proves the integrated workflow on XIAO ESP32-S3: 1 MSPS digital, 83.3 kSPS total ADC, shared t0/trigger/skew metadata, no-wiring self-test and saved-capture rendering.',
+      'One mixed-signal instrument: up to 8 configurable AD/DI/DO channels, analog or digital threshold triggering, shared device timebase, UART/SPI/I²C decoders, and per-pin digital outputs in a single oscilloscope-style view.',
+    note: 'V0.2 proves the integrated workflow on XIAO ESP32-S3: 1 MSPS digital, 83.3 kSPS total ADC, shared t0/trigger/skew metadata, no-wiring self-test and saved-capture rendering. Firmware 0.3+ adds an ADC threshold trigger on D0–D3.',
     accent: '#2dd4bf',
     appUrl: 'https://hotwire-lab.github.io/bench/',
     repoUrl: 'https://github.com/hotwire-lab/bench',
@@ -37,8 +37,9 @@ export const TOOLS: HotWireTool[] = [
     specs: [
       { label: 'Channels', value: '8 configurable: AD (D0–D3), DI/DO (D0–D7)' },
       { label: 'Rates', value: '1 MSPS digital · 83.3 kSPS total ADC' },
+      { label: 'Trigger', value: 'Digital edge or AD level 0–3300 mV' },
       { label: 'View', value: 'Shared timebase · UART/SPI/I²C · generator' },
-      { label: 'Firmware', value: 'v0.2.0+ (S3, mixed-signal)' },
+      { label: 'Firmware', value: 'v0.3.0+ (S3, analog trigger)' },
     ],
   },
   {

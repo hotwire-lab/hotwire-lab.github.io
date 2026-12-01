@@ -32,7 +32,7 @@ export const TOOLS: HotWireTool[] = [
     appUrl: 'https://hotwire-lab.github.io/bench/',
     repoUrl: 'https://github.com/hotwire-lab/bench',
     image: '/images/bench.jpg',
-    imageAlt: 'HotWire Bench mixed-signal view with analog channels, digital lanes, UART decode and generator controls',
+    imageAlt: 'HotWire Bench mixed-signal scope with all AD/DI/DO channels on one graticule, bottom channel bar, UART decode and generator controls',
     firmwareMin: 'v0.2.0+',
     specs: [
       { label: 'Channels', value: '8 configurable: AD (D0–D3), DI/DO (D0–D7)' },
